@@ -1,0 +1,12 @@
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\bin\Debug\net8.0\BmNy.Core.deps.json
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\bin\Debug\net8.0\BmNy.Core.dll
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\bin\Debug\net8.0\BmNy.Core.pdb
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\BmNy.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\BmNy.Core.AssemblyInfoInputs.cache
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\BmNy.Core.AssemblyInfo.cs
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\BmNy.Core.csproj.CoreCompileInputs.cache
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\BmNy.Core.sourcelink.json
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\BmNy.Core.dll
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\refint\BmNy.Core.dll
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\BmNy.Core.pdb
+C:\Users\norep\Documents\GitHub\bm-ny\src\BmNy.Core\obj\Debug\net8.0\ref\BmNy.Core.dll
